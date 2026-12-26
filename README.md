@@ -18,6 +18,21 @@ Yapay zeka API entegrasyonu ile kullanıcı ölçülerine göre kişiselleştiri
 - Önyüz için HTML5, CSS3, Bootstrap 5, JavaScript, jQuery
 - Veritabanı için SQL Server
 
+## Yapay Zekâ Özelliği İçin API Anahtarı
+Yapay zekâ destekli egzersiz ve diyet önerisi modülü Google Gemini API kullanır. Güvenlik nedeniyle repoda API anahtarı bulunmaz; bu özelliği kullanmak için kendi anahtarınızı koda girmeniz gerekir:
+
+1. [Google AI Studio](https://aistudio.google.com/apikey) üzerinden bir API anahtarı oluşturun.
+2. `GymWebsite/Controllers/Mvc/AiAssistantController.cs` dosyasını açın.
+3. `GetAIPlan` ve `ChatWithCoach` metotlarındaki `BURAYA_API_ANAHTARINIZI_YAZIN` ifadelerinin **ikisini de** kendi anahtarınızla değiştirin:
+
+```csharp
+string apiKey = "BURAYA_API_ANAHTARINIZI_YAZIN";
+```
+
+Anahtar girilmezse yapay zekâ modülü çalışmaz.
+
+> **Uyarı:** Anahtarınızı girdikten sonra bu dosyayı herkese açık bir repoya commit etmeyin.
+
 ## Projeyi Geliştirenler
 - G221210020 - Ayhan Dalkıran
 - G231210080 - Hansın Evren Taşel
